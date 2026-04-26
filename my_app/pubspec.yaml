@@ -1,0 +1,46 @@
+name: my_app
+description: Placement Management Application for Cummins College
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase - Compatible versions
+  firebase_core: ^2.32.0
+  firebase_auth: ^4.20.0
+  cloud_firestore: ^4.17.5
+  firebase_storage: ^11.7.7
+  
+  # File picker
+  file_picker: ^6.1.1
+  open_file: ^3.3.2
+  
+  # Excel Export & Charts
+  excel: ^4.0.6
+  fl_chart: ^0.65.0
+  
+  # UI
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.2
+  intl: ^0.19.0
+  table_calendar: ^3.1.2
+  
+  # Utilities
+  url_launcher: ^6.3.1
+  shared_preferences: ^2.5.2
+  http: ^1.1.0  # For email API calls
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
